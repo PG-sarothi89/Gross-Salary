@@ -1,4 +1,5 @@
 #include <stdio.h>
+// gross Salary
 int main()
 {
     float salary, house_rent, allowance, gross_salary;
